@@ -1,0 +1,1 @@
+export const Component48 = () => <div style={{border: '1px solid gray', margin: '2px'}}>Comp 48</div>;

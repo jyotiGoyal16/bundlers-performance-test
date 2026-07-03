@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "lib": ["DOM", "ES6"],
+
+    "jsx": "react-jsx",
+
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+
+    "isolatedModules": true,
+
+    "sourceMap": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "types": ["react", "react-dom"]
+  },
+  "include": ["src"]
+}

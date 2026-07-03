@@ -1,0 +1,7 @@
+console.log("tes");
+
+const add = (a: number, b: number): number => {
+    return a + b
+}
+
+export {add};
